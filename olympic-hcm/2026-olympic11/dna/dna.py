@@ -93,3 +93,6 @@ def output():
 if __name__ == '__main__':
     input()
     output()
+
+    sys.stdin.close()
+    sys.stdout.close()
