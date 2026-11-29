@@ -13,6 +13,8 @@
 !*.txt
 !.gitignore
 !.vscode
+!*.inp
+!*.out
 
 # 4. Explicitly ignore Windows executables
 *.exe
